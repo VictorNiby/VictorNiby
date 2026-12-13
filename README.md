@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./banner.png" width="100%" alt="Nibinho - Moonlit forest"/>
+<img src="./wp.png" width="100%" alt="Nibinho - Moonlit forest"/>
 
 </div>
 
