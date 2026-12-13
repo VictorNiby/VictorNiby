@@ -1,7 +1,7 @@
 <!-- Cambia TU_USUARIO por tu usuario de GitHub -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nibinho - Growing ideas, one line at a time.">
+  <img src="/banner.svg" width="100%" alt="Nibinho - Growing ideas, one line at a time.">
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="520" alt="">
+  <img src="/divider.svg" width="520" alt="">
 </p>
 
 <h3 align="center">Sobre mí</h3>
@@ -33,30 +33,23 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="520" alt="">
+  <img src="/divider.svg" width="520" alt="">
 </p>
 
-<h3 align="center">Proyectos</h3>
+<!-- <h3 align="center">Proyectos</h3>
 
 <div align="center">
 
 | Proyecto | Descripción |
 |:---:|:---:|
-| [nombre-del-proyecto](https://github.com/TU_USUARIO/nombre-del-proyecto) | Descripción corta |
-| [otro-proyecto](https://github.com/TU_USUARIO/otro-proyecto) | Descripción corta |
-| [tercer-proyecto](https://github.com/TU_USUARIO/tercer-proyecto) | Descripción corta |
+| [nombre-del-proyecto](https://github.com/xxx) | Descripción corta |
+| [otro-proyecto](https://github.com/xxx) | Descripción corta |
+| [tercer-proyecto](https://github.com/xxx) | Descripción corta |
 
-</div>
-
-<p align="center">
-  <img src="assets/divider.svg" width="520" alt="">
-</p>
-
-<h3 align="center">Contacto</h3>
+</div> -->
 
 <p align="center">
-  <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0d1512?style=for-the-badge&logo=github&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="GitHub"></a>
-  <a href="https://linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0d1512?style=for-the-badge&logo=linkedin&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="LinkedIn"></a>
+  <img src="/divider.svg" width="520" alt="">
 </p>
 
 <p align="center">
