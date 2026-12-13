@@ -51,6 +51,16 @@
   <img src="/divider.svg" width="520" alt="">
 </p> -->
 
+<h3 align="center">Lenguajes</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorNiby&layout=compact&hide_title=true&langs_count=6&card_width=420&bg_color=0d1512&border_color=1c3327&text_color=a8c4ae" alt="Lenguajes más usados">
+</p>
+
+<p align="center">
+  <img src="/divider.svg" width="520" alt="">
+</p>
+
 <p align="center">
   <sub>Obrigado, cara.</sub>
 </p>
