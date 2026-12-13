@@ -24,12 +24,11 @@
 
 <p align="center">
   Desarrollador que disfruta construir con calma.<br>
-  Prefiero avanzar despacio y entender bien lo que hago,<br>
-  antes que correr y dejar cosas a medias.
+  Prefiero avanzar despacio y entender bien lo que hago.<br>
 </p>
 
 <p align="center">
-  <sub>Trabajando en <b>tu proyecto actual</b> &nbsp;·&nbsp; Aprendiendo <b>Rust</b> &nbsp;·&nbsp; Pregúntame sobre <b>PHP y Laravel</b></sub>
+  <sub>Tranquilidad y <b>felicidad</b> &nbsp;·&nbsp; Aprendiendo <b>Rust</b></sub>
 </p>
 
 <p align="center">
@@ -48,10 +47,10 @@
 
 </div> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="/divider.svg" width="520" alt="">
-</p>
+</p> -->
 
 <p align="center">
-  <sub>Gracias por pasar por aquí.</sub>
+  <sub>Obrigado, cara.</sub>
 </p>
