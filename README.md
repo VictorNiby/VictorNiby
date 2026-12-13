@@ -1,54 +1,64 @@
 <!-- Cambia TU_USUARIO por tu usuario de GitHub -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=0d1512,14241b,1c3327&section=header&text=Nibinho&fontSize=52&fontColor=e8efe3&fontAlignY=40&desc=Growing%20ideas%2C%20one%20line%20at%20a%20time.&descSize=16&descColor=a8c4ae&descAlignY=62" width="100%" alt="Nibinho">
+  <img src="assets/banner.svg" width="100%" alt="Nibinho - Growing ideas, one line at a time.">
 </p>
 
 <p align="center">
-  <sub>Slow growth is still growth.</sub>
+  <i>Slow growth is still growth.</i>
 </p>
 
-<br>
-
-## Sobre mí
-
-Desarrollador que disfruta de construir las cosas con calma. Prefiero avanzar despacio y entender bien lo que hago, antes que correr y dejar cosas a medias.
-
-- Trabajando en: *(tu proyecto actual)*
-- Aprendiendo: Rust
-- Me puedes preguntar sobre: PHP, Laravel y desarrollo web
-
-<br>
-
-## Tecnologías
-
-<p>
-  <img src="https://img.shields.io/badge/PHP-1b2a22?style=flat-square&logo=php&logoColor=a8c4ae" alt="PHP">
-  <img src="https://img.shields.io/badge/JavaScript-1b2a22?style=flat-square&logo=javascript&logoColor=a8c4ae" alt="JavaScript">
-  <img src="https://img.shields.io/badge/CSS-1b2a22?style=flat-square&logo=css3&logoColor=a8c4ae" alt="CSS">
-  <img src="https://img.shields.io/badge/Laravel-1b2a22?style=flat-square&logo=laravel&logoColor=a8c4ae" alt="Laravel">
-  <img src="https://img.shields.io/badge/Rust-1b2a22?style=flat-square&logo=rust&logoColor=a8c4ae" alt="Rust">
+<p align="center">
+  <img src="https://img.shields.io/badge/PHP-0d1512?style=for-the-badge&logo=php&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-0d1512?style=for-the-badge&logo=javascript&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="JavaScript">
+  <img src="https://img.shields.io/badge/CSS-0d1512?style=for-the-badge&logo=css3&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="CSS">
+  <img src="https://img.shields.io/badge/Laravel-0d1512?style=for-the-badge&logo=laravel&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="Laravel">
+  <img src="https://img.shields.io/badge/Rust-0d1512?style=for-the-badge&logo=rust&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="Rust">
 </p>
 
-<br>
+<p align="center">
+  <img src="assets/divider.svg" width="520" alt="">
+</p>
 
-## Proyectos
+<h3 align="center">Sobre mí</h3>
+
+<p align="center">
+  Desarrollador que disfruta construir con calma.<br>
+  Prefiero avanzar despacio y entender bien lo que hago,<br>
+  antes que correr y dejar cosas a medias.
+</p>
+
+<p align="center">
+  <sub>Trabajando en <b>tu proyecto actual</b> &nbsp;·&nbsp; Aprendiendo <b>Rust</b> &nbsp;·&nbsp; Pregúntame sobre <b>PHP y Laravel</b></sub>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" width="520" alt="">
+</p>
+
+<h3 align="center">Proyectos</h3>
+
+<div align="center">
 
 | Proyecto | Descripción |
-|---|---|
+|:---:|:---:|
 | [nombre-del-proyecto](https://github.com/TU_USUARIO/nombre-del-proyecto) | Descripción corta |
 | [otro-proyecto](https://github.com/TU_USUARIO/otro-proyecto) | Descripción corta |
 | [tercer-proyecto](https://github.com/TU_USUARIO/tercer-proyecto) | Descripción corta |
 
-<br>
+</div>
 
-## Contacto
+<p align="center">
+  <img src="assets/divider.svg" width="520" alt="">
+</p>
 
-<p>
-  <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-1b2a22?style=flat-square&logo=github&logoColor=a8c4ae" alt="GitHub"></a>
-  <a href="https://linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-1b2a22?style=flat-square&logo=linkedin&logoColor=a8c4ae" alt="LinkedIn"></a>
+<h3 align="center">Contacto</h3>
+
+<p align="center">
+  <a href="https://github.com/TU_USUARIO"><img src="https://img.shields.io/badge/GitHub-0d1512?style=for-the-badge&logo=github&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0d1512?style=for-the-badge&logo=linkedin&logoColor=9fd3b0&labelColor=0d1512&color=1c3327" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=gradient&customColorList=0d1512,14241b,1c3327&section=footer" width="100%" alt="">
+  <sub>Gracias por pasar por aquí.</sub>
 </p>
